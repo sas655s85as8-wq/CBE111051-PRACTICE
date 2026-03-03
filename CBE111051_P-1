@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>系上公告列表</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; margin: 20px; }
+        header, nav, main, footer { border: 1px solid #ccc; padding: 15px; margin-bottom: 10px; }
+        article { border-bottom: 1px dashed #aaa; padding: 10px 0; }
+        .date { color: #666; font-size: 0.9em; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>資訊工程系</h1>
+    </header>
+
+    <nav>
+        <a href="#">首頁</a> | <a href="#">系所概況</a> | <a href="#">最新消息</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>公告列表區</h2>
+            
+            <article>
+                <h3>2026 年度專題演講：人工智慧的未來</h3>
+                <p class="date">發佈日期：2026-03-01</p>
+                <p>摘要：本次演講邀請到業界專家分享最新的 AI 發展趨勢，歡迎全系師生參加。</p>
+                <a href="#">Read more</a>
+            </article>
+
+            <article>
+                <h3>學年度獎學金申請開始</h3>
+                <p class="date">發佈日期：2026-02-25</p>
+                <p>摘要：請符合資格的同學於期限內向系辦公室提交申請表格與相關證明文件。</p>
+                <a href="#">Read more</a>
+            </article>
+
+            <article>
+                <h3>實驗室安全宣導講習</h3>
+                <p class="date">發佈日期：2026-02-20</p>
+                <p>摘要：為確保實驗室安全，所有進入實驗室之研究生必須參加本次安全教育訓練。</p>
+                <a href="#">Read more</a>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 電腦科學與人工智慧學系 </p>
+    </footer>
+
+</body>
+</html>
